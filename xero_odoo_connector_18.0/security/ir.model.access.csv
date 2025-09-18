@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_xero_config,xero.config,model_xero_config,,1,1,1,1
+access_xero_sync,xero.sync,model_xero_sync,,1,1,1,1
+access_xero_token,xero.token,model_xero_token,,1,1,1,1

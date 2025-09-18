@@ -1,0 +1,117 @@
+# Xero Connector for Odoo
+
+The **Xero Connector** module provides seamless integration between **Odoo** and **Xero Accounting**.  
+It helps businesses keep their accounting and ERP systems in sync by automating the transfer of financial data such as contacts, products, accounts, invoices, and payments.
+
+With this connector, you no longer need to manually export/import spreadsheets — the sync happens directly via Xero's API.
+
+
+## Key Features
+
+- **Connect Odoo with Xero Organization**
+  - Secure OAuth2 connection with Client ID and Client Secret from Xero Developer portal.
+  - Support for multiple companies/tenants.
+
+- **Contacts**
+  - Import Xero contacts into Odoo partners.
+  - Export Odoo partners to Xero.
+
+- **Products / Items**
+  - Import Xero items into Odoo products.
+  - Export Odoo products to Xero.
+
+- **Accounts**
+  - Import chart of accounts from Xero.
+  - Map accounts for income, expense, and balance sheet reporting.
+
+- **Invoices**
+  - Export Odoo customer/vendor invoices to Xero.
+  - Import Xero invoices into Odoo for reconciliation.
+
+- **Payments**
+  - Import payment records from Xero.
+  - Export payments from Odoo to Xero (linked with authorized invoices).
+
+- **Sync Logs**
+  - Track each synchronization (success or failure).
+  - Error messages are clearly logged for troubleshooting.
+
+---
+
+## Benefits
+
+- **No more double data entry** – reduce manual work and avoid human errors.
+- **Real-time synchronization** – keep both Odoo and Xero updated.
+- **Accurate financial reporting** – ensure accounts, invoices, and payments are consistent.
+- **Scalable solution** – works for small, medium, and enterprise-level businesses.
+
+---
+
+## Installation
+
+1. **Download the Module**  
+   Place the `xero_integration` folder into your Odoo `addons` directory.
+
+2. **Update App List**  
+   In Odoo, go to **Apps → Update Apps List** and search for **Xero Connector**.
+
+3. **Install the Module**  
+   Click **Install** to enable the connector.
+
+---
+
+## Configuration
+
+1. Go to the **Xero Developer Portal**:  
+   [https://developer.xero.com/](https://developer.xero.com/)
+
+2. **Create a New App**:
+   - Provide App Name, Company, and Redirect URL.
+   - Copy the **Client ID** and **Client Secret**.
+
+3. In **Odoo**:
+   - Navigate to **Xero Connector → Configuration**.
+   - Enter your Client ID, Client Secret, and authorize the connection.
+   - Once connected, you can sync data (Contacts, Products, Invoices, Payments, Accounts).
+
+---
+
+## Usage
+
+- **Importing Data**:  
+  From the **Xero Connector Dashboard**, select what you want to import (Contacts, Products, Accounts, Invoices, Payments).  
+
+- **Exporting Data**:  
+  Create or update data in Odoo, then use the export button to push it into Xero.  
+
+- **Logs**:  
+  Go to the **Sync Logs** menu to check synchronization status and error details.
+
+---
+
+## Screenshots
+
+### Connect with Xero
+![Connect Xero](connect_xero.png)
+
+### Configure Credentials
+![Xero Credentials](credentials.png)
+
+### Odoo Xero Dashboard
+![Odoo Xero Configuration](connect_to_xero.png)
+
+### Import and Export Data
+![Import Export](import_export.png)
+
+---
+
+## Compatibility
+
+- Odoo **16, 17, 18** Community & Enterprise editions.
+- Works with latest **Xero API v2.0**.
+
+---
+
+
+
+
